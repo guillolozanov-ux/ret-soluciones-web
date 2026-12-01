@@ -14,3 +14,7 @@
 .rovodev/
 .vibe/
 skills-lock.json
+.env
+.env.*
+*.pem
+*.key
